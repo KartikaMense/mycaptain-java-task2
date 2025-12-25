@@ -1,20 +1,16 @@
+// Array operations: display, min and max
+
 import java.util.Scanner;
 import java.util.Arrays;
 
 public class Task2 {
-
-    // Method to display array
     public static void displayArray(int[] arr) {
         System.out.println("Array elements: " + Arrays.toString(arr));
     }
-
-    // Method to sort array
     public static void sortArray(int[] arr) {
         Arrays.sort(arr);
         System.out.println("Sorted array: " + Arrays.toString(arr));
     }
-
-    // Method to find max and min
     public static void findMinMax(int[] arr) {
         int min = arr[0];
         int max = arr[0];
