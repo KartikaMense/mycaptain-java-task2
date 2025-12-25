@@ -1,4 +1,7 @@
+
 // Sorting logic implemented using Arrays.sort()
+
+// Array operations: display, min and max
 
 import java.util.Scanner;
 import java.util.Arrays;
